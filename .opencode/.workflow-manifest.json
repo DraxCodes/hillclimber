@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "base": "drax-ai-workflow",
-  "version": "0.4.1",
-  "commit": "ed1aa0f",
-  "installedAt": "2026-11-17T22:09:33.686Z",
+  "version": "0.4.2",
+  "commit": "ef66e9e",
+  "installedAt": "2026-11-17T22:34:02.840Z",
   "files": {
     ".opencode/agents/plan-architect.md": "sha256:93e2db8627c5ac13e3ec29043e7d186f271e81e599c037a43c47d9488a20d1bb",
     ".opencode/agents/quality-gatekeeper.md": "sha256:dfd6109aac01af2ce694286b2dd60ef98b6481536926f3d011b68459cc4bba3c",
-    ".opencode/agents/security-auditor.md": "sha256:9392de023c9f3bcff6e7c5c46bc533934cf681b410a892d928a480134ac6ad6c",
-    ".opencode/agents/task-orchestrator.md": "sha256:8f653be264fa49fd4281455bd54aab95dc3e841c0bec20fb7253bb8629deaa37",
+    ".opencode/agents/security-auditor.md": "sha256:558ebc5862dbeb89b7ffda0f9eca63cafb189aa700b12f6d1eb210ff53b6e75c",
+    ".opencode/agents/task-orchestrator.md": "sha256:ab5c2ae27a97c2b015c14d5d86dd940a88abc65fcadd42b960fe13a04458113a",
     ".opencode/commands/council.md": "sha256:18d27af310bc0c06cb2c5817b78fd6726aeb876c54c56f286eafaa91032347a2",
     ".opencode/commands/grill-me.md": "sha256:23c6bf703b7e8a52bd0713a28086475804e295af580ae3e93919959e28a0a7ed",
     ".opencode/commands/handoff.md": "sha256:1688a961a6399670b1858abb136e1db1b86d0207abfa154ad6b942dc85e61f53",
@@ -67,7 +67,7 @@
     ".github/skills/workflow-base/references/seam.md": "sha256:298cfc83006ee779f98023e071bb80bb577e884c2286fa0943e20356ac88b7f0",
     ".github/skills/workflow-base/SKILL.md": "sha256:5509872d61b9617aa079adb320e4a8f65afb2b0fdbcd44b7b404bbf609a01dee"
   },
-  "agentsBlockHash": "sha256:e390ce126bfcac431054679d916b5d23eb7779f6a8ac9241c11495206e2bcc33",
+  "agentsBlockHash": "sha256:7d36ad77b28e2c30d0958757c920fb04699e100d7c6ce877f1a3b40f74238e53",
   "packs": [
     "engineering"
   ]

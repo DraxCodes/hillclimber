@@ -298,6 +298,26 @@ started with `node scripts/dev/host.mjs start`, the checks ran, and it was
 stopped before the commit. `dotnet test` ran with the host stopped, as the
 Windows note requires.
 
+## 0.4.2 — spend discipline
+
+Cost follows context size: a review that reads a whole tree, not the number of steps,
+is what costs money. The rules now live in the managed `AGENTS.md` block (loaded in
+every session, both harnesses), so they survive a forgotten conversation:
+
+- Lens (one change, every change) / gate (one artifact, per iteration) / audit
+  (everything since a fixed point, at a release, once).
+- Scope every review before starting it: a fixed point plus paths, never "the repo".
+- Default to the change, not the repository.
+- Give a delegated brief a scope — a subagent starts with no context.
+- Escalate the model, not the scope: send the finding, not the diff it came from.
+- State the cost of a big review in one line before running it.
+
+Also added: a `Scope` section to `security-auditor.md`, delegation rules in
+`task-orchestrator.md`, and a `Spend discipline` section in the base README.
+
+Re-vendored here: 5 files written, `check: clean: 61 files`, `doctor: no errors;
+hillclimb: rubric perception`.
+
 ## 0.4.1 — hillclimb agents follow the selected rubric
 
 Base: v0.4.1 at `ed1aa0f` (tag `v0.4.1`), pushed to `main`.
