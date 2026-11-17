@@ -1,6 +1,6 @@
 ---
 name: quality-gatekeeper
-description: "Read-only gatekeeper that scores each hillclimb iteration against the 1–10 perception rubric and enforces the test/build floor"
+description: "Read-only gatekeeper that scores each hillclimb iteration against the selected named rubric (perception, usability, performance or completeness) and enforces the test/build floor"
 tools: ['read', 'search', 'execute']
 user-invocable: true
 ---

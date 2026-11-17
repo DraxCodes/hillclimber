@@ -298,6 +298,30 @@ started with `node scripts/dev/host.mjs start`, the checks ran, and it was
 stopped before the commit. `dotnet test` ran with the host stopped, as the
 Windows note requires.
 
+## 0.4.1 — hillclimb agents follow the selected rubric
+
+Base: v0.4.1 at `ed1aa0f` (tag `v0.4.1`), pushed to `main`.
+
+A gap found while checking the VS Code Copilot path: the `quality-gatekeeper`,
+`plan-architect` and `task-orchestrator` still told the run to read
+`references/hillclimb-rubric.md`, which 0.4.0 had reduced to a pointer at
+`perception.md`. A `performance` or `completeness` run would therefore have scored
+the perception scale, and the gatekeeper's Copilot agent description advertised a
+perception-only gate.
+
+Fixed: all three agents now resolve the rubric like the skill does (explicit
+`Rubric: <name>`, then the seam's `rubrics.default`, then `perception`) and read
+`references/rubrics/<name>.md`; the gatekeeper's evidence and report sections are
+per-rubric instead of screenshot-only. A content test now fails if any agent,
+command or skill cites the moved path.
+
+Base `node --test`: `# tests 54`, `# pass 54`, `# fail 0`.
+
+Re-vendored here: 9 files written, `check: clean: 61 files`, `doctor: no errors;
+hillclimb: rubric perception`; `dotnet build` 0 warnings/0 errors; `dotnet test`
+764 passed, 0 failed. The `.github/agents/quality-gatekeeper.agent.md` description
+now names the selected rubric, so Copilot's agent picker is accurate.
+
 ## 0.4.0 — named rubrics, narrower presets
 
 Base: `drax-ai-workflow` v0.4.0 at `7436726` (tag `v0.4.0`), pushed to `main`.
