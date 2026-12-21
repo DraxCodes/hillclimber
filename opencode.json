@@ -4,7 +4,7 @@
   "compaction": {
     "auto": true,
     "buffer": "20%",
-    "keep": { "tokens": 12000 }
+    "keep": { "tokens": 24000 }
   },
   "tool_output": {
     "max_lines": 500,
@@ -21,19 +21,19 @@
       "models": {
         "deepseek-v4.1-flash-1017": {
           "name": "DeepSeek 4.1 Flash 1017 (Surplus)",
-          "limit": { "context": 250000, "output": 32000 }
+          "limit": { "context": 1048576, "output": 32000 }
         },
         "glm-5.3-flash": {
           "name": "GLM 5.3 Flash (Surplus)",
           "tool_call": true,
           "reasoning": true,
-          "limit": { "context": 250000, "output": 32000 }
+          "limit": { "context": 1048576, "output": 32000 }
         },
         "qwen3.8-flash": {
           "name": "Qwen 3.8 Flash (Surplus)",
           "tool_call": true,
           "reasoning": true,
-          "limit": { "context": 250000, "output": 32000 }
+          "limit": { "context": 1000000, "output": 32000 }
         },
         "claude-haiku-4.5": {
           "name": "Claude Haiku 4.5 (Surplus)",
@@ -45,13 +45,13 @@
           "name": "Claude Sonnet 5 (Surplus)",
           "tool_call": true,
           "reasoning": true,
-          "limit": { "context": 250000, "output": 32000 }
+          "limit": { "context": 1000000, "output": 32000 }
         },
         "claude-sonnet-4.6": {
           "name": "Claude Sonnet 4.6 (Surplus)",
           "tool_call": true,
           "reasoning": true,
-          "limit": { "context": 250000, "output": 32000 }
+          "limit": { "context": 1000000, "output": 32000 }
         }
       }
     }
